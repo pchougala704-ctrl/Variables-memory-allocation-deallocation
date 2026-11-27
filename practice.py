@@ -577,30 +577,40 @@
 
 
 
-import time
-import os
+# import time
+# import os
 
-colors = [
-    "\033[91m", "\033[93m", "\033[92m",
-    "\033[96m", "\033[94m", "\033[95m"
-]
-reset = "\033[0m"
+# colors = [
+#     "\033[91m", "\033[93m", "\033[92m",
+#     "\033[96m", "\033[94m", "\033[95m"
+# ]
+# reset = "\033[0m"
 
-rainbow = "🌈 R A I N B O W 🌈"
+# rainbow = "🌈 R A I N B O W 🌈"
 
-for i in range(20):
-    os.system("cls" if os.name == "nt" else "clear")
+# for i in range(20):
+#     os.system("cls" if os.name == "nt" else "clear")
     
-    print("\n" * 3)
-    print(" " * i, end="")
+#     print("\n" * 3)
+#     print(" " * i, end="")
 
-    for j, char in enumerate(rainbow):
-        print(colors[(i + j) % len(colors)] + char, end="")
+#     for j, char in enumerate(rainbow):
+#         print(colors[(i + j) % len(colors)] + char, end="")
 
-    print(reset)
-    print("\n" * 3)
-    print(" " * 15 + "✨ Spread Happiness ✨")
+#     print(reset)
+#     print("\n" * 3)
+#     print(" " * 15 + "✨ Spread Happiness ✨")
 
-    time.sleep(0.15)
+#     time.sleep(0.15)
 
-print("\n🌈 Have a colorful day! 💖")
+# print("\n🌈 Have a colorful day! 💖")
+
+
+
+
+
+print("InNormal Pyramid")
+for i in range(5):
+    X="*"
+    X=X*i
+    print(f'{X:^10}')
